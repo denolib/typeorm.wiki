@@ -72,7 +72,7 @@ The following patterns are not supported:
 
 Some types are treated differently from the original typeorm:
 
-- `int8`, `bigint`, and `unsigned big int` should be mapped to `BigInt`
+- `int8`, `bigint`, and `unsigned big int` should be mapped to `BigInt` [#88](https://github.com/denolib/typeorm/pull/88)
 
 ## Required permissions
 
