@@ -7,7 +7,7 @@
 1. Update [src/version.ts](https://github.com/denolib/typeorm/blob/master/src/version.ts)
 2. [Make a new release.](https://github.com/denolib/typeorm/releases)
 
-I want to automate these steps.
+We want to automate these steps.
 
 #### How to bump Deno
 
