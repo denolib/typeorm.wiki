@@ -1,1 +1,85 @@
-Welcome to the denolib/typeorm wiki!
+**TODO: Move this page to .md in repo**
+
+## How to release
+
+1. Update [src/version.ts](https://github.com/denolib/typeorm/blob/master/src/version.ts)
+2. [Make a new release.](https://github.com/denolib/typeorm/releases)
+
+I want to automate these steps.
+
+## How to bump Deno
+
+1. Update [ci.yml](https://github.com/denolib/typeorm/blob/master/.github/workflows/ci.yml)
+2. Bump deno_std using [dem](https://github.com/syumai/dem)
+
+```sh
+$ dem update https://deno.land/std@v0.37.1
+```
+
+## Limitations/Differences
+
+#### Decorator metadata is not supported
+
+Using decorator metadata in Deno causes circular references between entities for the following reasons:
+
+* Deno only supports `esnext` as a compilation target.
+* TypeORM is not yet compatible with `esnext`.
+
+See also: https://github.com/typeorm/typeorm/issues/4103
+
+**Workarounds:**
+
+- use [EntitySchema](https://typeorm.io/#/separating-entity-definition) instead of ES decorators and decorator metadata.
+- specify the column type with `ColumnOptions.type` as follows:
+
+```typescript
+@Entity()
+class User {
+  @PrimaryGeneratedColumn()
+  id: number;
+
+  @Column({ type: 'varchar' }) // or `@Column({ type: String })`
+  name!: string;
+}
+```
+
+#### `@TransactionRepository` is not supported
+
+This decorator depends on decorator metadata.
+
+#### `@Column`
+
+- `ColumnOptions.type` is required.
+  - This is due to lack of decorator metadata support.
+
+#### binary type is mapped to `Uint8Array` instead of `Buffer`
+
+- This is because in Deno, binary data is usually represented by a Uint8Array.
+
+#### glob
+
+The following patterns are not supported:
+
+- `/path/to/entities/*{.js,.ts}`
+
+#### ~~(sqlite only) `@CreateDateColumn` and `@UpdateDateColumn` are not currently supported~~
+
+- https://github.com/dyedgreen/deno-sqlite/blob/a68be951b8a09e5df3eb76a1659d93e18ba048c5/build/src/vfs.c#L235
+
+#### SqliteDriver
+
+Some types are treated differently from the original typeorm:
+
+- `int8`, `bigint`, and `unsigned big int` should be mapped to `BigInt`
+
+## Required permissions
+
+|driver|--allow-read|--allow-write|--allow-net|--allow-env|--allow-plugin|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|sqlite| :heavy_check_mark: | :heavy_check_mark: ||||
+|postgres|||:heavy_check_mark:|||
+|mysql|||:heavy_check_mark:|||
+
+## Examples
+
+- [typeorm-dinatra-example](https://github.com/uki00a/typeorm-dinatra-example)
