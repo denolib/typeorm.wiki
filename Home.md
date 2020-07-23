@@ -9,7 +9,7 @@
 
 I want to automate these steps.
 
-#### How to bump Deno/vendor modules
+#### How to bump Deno
 
 1. Update [ci.yml](https://github.com/denolib/typeorm/blob/master/.github/workflows/ci.yml)
 2. Bump deno_std using [dem](https://github.com/syumai/dem)
