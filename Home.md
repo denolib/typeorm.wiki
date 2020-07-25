@@ -2,6 +2,10 @@
 
 ## Development
 
+#### Versioning
+
+TODO
+
 #### How to release
 
 1. Update [src/version.ts](https://github.com/denolib/typeorm/blob/master/src/version.ts)
