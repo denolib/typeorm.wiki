@@ -84,7 +84,7 @@ Some types are treated differently from the original typeorm:
 |postgres|||:heavy_check_mark:||||
 |mysql|||:heavy_check_mark:||||
 
-## Examples
+## Examples/Articles
 
 - [typeorm-dinatra-example](https://github.com/uki00a/typeorm-dinatra-example)
 - [Create a Deno Rest API: A promising start with Alosaur and TypeORM](https://dev.to/hugoblanc/create-a-deno-rest-api-a-promising-start-with-alosaur-and-typeorm-n28)
