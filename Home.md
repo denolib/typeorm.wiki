@@ -11,8 +11,6 @@ TODO
 1. Update [src/version.ts](https://github.com/denolib/typeorm/blob/master/src/version.ts)
 2. [Make a new release.](https://github.com/denolib/typeorm/releases)
 
-We want to automate these steps.
-
 #### How to bump Deno
 
 1. Update [ci.yml](https://github.com/denolib/typeorm/blob/master/.github/workflows/ci.yml)
@@ -80,11 +78,11 @@ Some types are treated differently from the original typeorm:
 
 ## Required permissions
 
-|driver|--allow-read|--allow-write|--allow-net|--allow-env|--allow-plugin|
-|:---:|:---:|:---:|:---:|:---:|:---:|
-|sqlite| :heavy_check_mark: | :heavy_check_mark: ||||
-|postgres|||:heavy_check_mark:|||
-|mysql|||:heavy_check_mark:|||
+|driver|--allow-read|--allow-write|--allow-net|--allow-env|--allow-plugin|--allow-run|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|sqlite| :heavy_check_mark: | :heavy_check_mark: |||||
+|postgres|||:heavy_check_mark:||||
+|mysql|||:heavy_check_mark:||||
 
 ## Examples
 
