@@ -87,3 +87,4 @@ Some types are treated differently from the original typeorm:
 ## Examples
 
 - [typeorm-dinatra-example](https://github.com/uki00a/typeorm-dinatra-example)
+- [Create a Deno Rest API: A promising start with Alosaur and TypeORM](https://dev.to/hugoblanc/create-a-deno-rest-api-a-promising-start-with-alosaur-and-typeorm-n28)
