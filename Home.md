@@ -4,7 +4,7 @@
 
 #### Versioning
 
-TODO
+TODO: Current versioning is not ideal :cry:
 
 #### How to release
 
