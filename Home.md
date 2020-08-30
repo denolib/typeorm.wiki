@@ -17,7 +17,7 @@ TODO: Current versioning is not ideal :cry:
 2. Bump deno_std using [dem](https://github.com/syumai/dem)
 
 ```sh
-$ dem update https://deno.land/std@v0.37.1
+$ dem update https://deno.land/std@0.67.0
 ```
 
 ## Limitations/Differences
