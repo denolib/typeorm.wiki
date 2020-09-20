@@ -78,11 +78,13 @@ Some types are treated differently from the original typeorm:
 
 ## Required permissions
 
-|driver|--allow-read|--allow-write|--allow-net|--allow-env|--allow-plugin|--allow-run|
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|sqlite| :heavy_check_mark: | :heavy_check_mark: |||||
-|postgres|||:heavy_check_mark:||||
-|mysql|||:heavy_check_mark:||||
+This module requires `--allow-net` permission, because it uses dynamic import to implement lazy loading of third party modules. The following table shows the additional permissions required for each driver:
+
+|driver|--allow-read|--allow-write|--allow-env|--allow-plugin|--allow-run|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|sqlite| :heavy_check_mark: | :heavy_check_mark: ||||
+|postgres||||||
+|mysql||||||
 
 ## Examples
 
