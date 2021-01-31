@@ -74,7 +74,13 @@ The following patterns are not supported:
 
 Some types are treated differently from the original typeorm:
 
-- `int8`, `bigint`, and `unsigned big int` should be mapped to `BigInt` [#88](https://github.com/denolib/typeorm/pull/88)
+- `int8`, `bigint`, and `unsigned big int` are mapped to `BigInt` [#88](https://github.com/denolib/typeorm/pull/88)
+
+#### PostgresDriver
+
+Some types are treated differently from the original typeorm:
+
+- `bigint` is mapped to `BigInt` instead of `String`.
 
 ## Required permissions
 
@@ -85,10 +91,6 @@ This module requires `--allow-net` permission, because it uses dynamic import to
 |sqlite| :heavy_check_mark: | :heavy_check_mark: ||||
 |postgres||||||
 |mysql||||||
-
-## Examples
-
-- [typeorm-dinatra-example](https://github.com/uki00a/typeorm-dinatra-example)
 
 ## Articles
 
