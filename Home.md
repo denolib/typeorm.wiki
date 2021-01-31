@@ -76,12 +76,6 @@ Some types are treated differently from the original typeorm:
 
 - `int8`, `bigint`, and `unsigned big int` are mapped to `BigInt` [#88](https://github.com/denolib/typeorm/pull/88)
 
-#### PostgresDriver
-
-Some types are treated differently from the original typeorm:
-
-- `bigint` and `int8` are mapped to `BigInt` instead of `String` [#136](https://github.com/denolib/typeorm/pull/137)
-
 ## Required permissions
 
 This module requires `--allow-net` permission, because it uses dynamic import to implement lazy loading of third party modules. The following table shows the additional permissions required for each driver:
