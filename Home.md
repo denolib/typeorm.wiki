@@ -80,7 +80,8 @@ Some types are treated differently from the original typeorm:
 
 Some types are treated differently from the original typeorm:
 
-- `bigint` is mapped to `BigInt` instead of `String` [#136](https://github.com/denolib/typeorm/pull/137)
+- `bigint` and `int8` are mapped to `BigInt` instead of `String` [#136](https://github.com/denolib/typeorm/pull/137)
+- `double precision` is mapped to `String` instead of `Number`
 
 ## Required permissions
 
