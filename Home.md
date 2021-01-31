@@ -80,7 +80,7 @@ Some types are treated differently from the original typeorm:
 
 Some types are treated differently from the original typeorm:
 
-- `bigint` is mapped to `BigInt` instead of `String`.
+- `bigint` is mapped to `BigInt` instead of `String` [#136](https://github.com/denolib/typeorm/pull/137)
 
 ## Required permissions
 
